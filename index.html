@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(27, 29, 14, 0.06);
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "background": "#fbfbe2",
+                        "inverse-on-surface": "#f2f2d9",
+                        "on-surface-variant": "#414846",
+                        "outline": "#717976",
+                        "surface-dim": "#dbdcc3",
+                        "outline-variant": "#c1c8c4",
+                        "surface-bright": "#fbfbe2",
+                        "surface-container-high": "#eaead1",
+                        "on-tertiary-fixed": "#241a00",
+                        "surface-container-low": "#f5f5dc",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "surface-variant": "#e4e4cc",
+                        "on-primary": "#ffffff",
+                        "inverse-surface": "#303221",
+                        "secondary-fixed": "#fedcbe",
+                        "on-background": "#1b1d0e",
+                        "on-secondary-fixed": "#291806",
+                        "on-secondary-fixed-variant": "#59422c",
+                        "on-secondary-container": "#796048",
+                        "on-error": "#ffffff",
+                        "primary": "#01261f",
+                        "on-surface": "#1b1d0e",
+                        "error": "#ba1a1a",
+                        "primary-container": "#1a3c34",
+                        "on-tertiary-container": "#4e3d00",
+                        "surface-container": "#efefd7",
+                        "surface": "#fbfbe2",
+                        "on-primary-fixed": "#00201a",
+                        "on-primary-container": "#83a69c",
+                        "on-primary-fixed-variant": "#2b4d44",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#43655c",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#cba72f",
+                        "primary-fixed": "#c5eadf",
+                        "surface-container-highest": "#e4e4cc",
+                        "tertiary": "#735c00",
+                        "inverse-primary": "#aacec3",
+                        "on-tertiary": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "on-error-container": "#93000a",
+                        "primary-fixed-dim": "#aacec3",
+                        "secondary-container": "#fedcbe",
+                        "secondary-fixed-dim": "#e1c1a4",
+                        "secondary": "#725a42",
+                        "tertiary-fixed": "#ffe088"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-tertiary-fixed selection:text-on-tertiary-fixed">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 w-full z-50 bg-[#fbfbe2]/80 backdrop-blur-xl shadow-sm">
+<nav class="flex justify-between items-center max-w-7xl mx-auto px-8 h-20">
+<div class="text-2xl font-bold tracking-tighter text-[#01261f] font-headline">Barlaskar Tea</div>
+<div class="hidden md:flex items-center space-x-12">
+<a class="text-[#735c00] border-b-2 border-[#735c00] pb-1 font-headline text-lg font-semibold tracking-tight" href="#">Shop</a>
+<a class="text-[#1b1d0e] opacity-80 font-headline text-lg font-semibold tracking-tight hover:text-[#725a42] transition-colors duration-300" href="#">About</a>
+<a class="text-[#1b1d0e] opacity-80 font-headline text-lg font-semibold tracking-tight hover:text-[#725a42] transition-colors duration-300" href="#">Bulk Orders</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="text-[#01261f]"><span class="material-symbols-outlined" data-icon="shopping_cart">shopping_cart</span></button>
+<button class="text-[#01261f]"><span class="material-symbols-outlined" data-icon="account_circle">account_circle</span></button>
+</div>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-[921px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Assam Tea Garden" class="w-full h-full object-cover brightness-75 scale-105" data-alt="Wide panoramic shot of rolling green tea plantations in Assam during dawn with soft morning mist and golden sunlight filtering through trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdfQ2vZPB89Q7RzMYJxuh_bAo62R0fjn6l_fkL_oLGm_lOvSpDvsZCkVOWfDiLPJEO_JAlqQqAzdADeNYNx-AcPHWJ5QYXs4OCtEXZdIv7cjMByDoeLOmTbQHvUXoJW7KlIB67CyXDX5euEk0Go7c6j5Za38fsUxvLSanSGkPXxWpFREt3WmbKWsMsqLQ3kTKAq0yKkzWkI9KAzuPW1-W26LSImQaFOTuvLczX9-fXhpKYTFNNxBjWVkZ1J-dhx5LETtqmh4zIl1VH"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/60 to-transparent"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-8 w-full">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed text-sm font-semibold tracking-widest uppercase mb-6">ESTABLISHED TRADITION</span>
+<h1 class="text-6xl md:text-8xl font-bold text-white font-headline leading-tight tracking-tighter mb-8 drop-shadow-2xl">
+                        Har Cup Mein Asli Assam Ka Swaad
+                    </h1>
+<p class="text-xl text-white/90 max-w-xl mb-10 leading-relaxed font-body">
+                        Directly from the sun-drenched gardens of Assam, we bring you the boldest flavor and most refreshing aroma in every sip.
+                    </p>
+<div class="flex space-x-4">
+<button class="bg-primary text-on-primary px-10 py-4 rounded-lg font-semibold text-lg hover:shadow-xl transition-all flex items-center space-x-2">
+<span>Shop Now</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-10 py-4 rounded-lg font-semibold text-lg hover:bg-white/20 transition-all">
+                            Our Story
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Highlights -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-16 space-y-4">
+<div class="max-w-2xl">
+<h2 class="text-4xl font-bold font-headline text-primary mb-4 italic">The Curated Collection</h2>
+<p class="text-on-surface-variant text-lg">Every leaf is selected for its strength and character, ensuring a perfect brew every single time.</p>
+</div>
+<a class="text-tertiary font-bold flex items-center space-x-2 border-b-2 border-tertiary-container pb-1" href="#">
+<span>View All Products</span>
+<span class="material-symbols-outlined text-sm" data-icon="chevron_right">chevron_right</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Product 1 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow transition-transform duration-500 hover:-translate-y-2">
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Smart Choice Tea" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Close up of dry CTC tea granules in a traditional jute bag with wooden scoop, soft natural lighting on wooden surface" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2Xx4rQkwx8_ooF2QRubn8OAknNhAGY6bVeE52llg1yccTK_1l_8HBPCTQlX_v_7roUqDuaFXPUEoymeyFFdT_2zdpEXWJMKnJaioysRcfqlWUa5FH_0dhEcexbQxSnlIocAtyxMbJCiLVRIy41TCoPpyyiP99z6-wxVrJ-w-2M_f7TbFw1NtDOnWlcKXUeFP2gTNW9NuyH2-zdboOhPcv5LHYHYnmOGXzfHt9kzVPjJoxKrBJ4ijMfPHYv1EuSShnTd3-Scf32XJw"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="text-xs font-bold uppercase tracking-widest text-secondary mb-2 block">Daily Essential</span>
+<h3 class="text-2xl font-bold font-headline text-primary">Smart Choice Tea</h3>
+</div>
+<div class="text-right">
+<span class="text-2xl font-bold text-primary">₹360</span>
+<span class="text-sm text-on-surface-variant block">per kg</span>
+</div>
+</div>
+<p class="text-on-surface-variant mb-6 leading-relaxed">The perfect companion for your morning rituals. Strong, consistent, and crafted for value without compromising on the authentic Assam aroma.</p>
+<button class="w-full py-4 border-2 border-primary text-primary font-bold rounded-lg group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+                                Add to Cart
+                            </button>
+</div>
+</div>
+<!-- Product 2 -->
+<div class="group relative bg-surface-container-lowest rounded-xl overflow-hidden editorial-shadow transition-transform duration-500 hover:-translate-y-2">
+<div class="absolute top-4 right-4 z-10">
+<span class="bg-tertiary text-white px-4 py-1 rounded-full text-xs font-bold tracking-widest">PREMIUM SELECTION</span>
+</div>
+<div class="aspect-[4/3] overflow-hidden">
+<img alt="Premium Special Tea" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Exquisite loose leaf tea leaves on a ceramic plate, elegant lighting highlighting the textures of high-quality golden tips" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDq4VPDfPxETYEHpN3tcWI_NYRZWV8TbnoUhscG-jkTOer6okJMc_1F_fua_bhg4aYD4lXR_FS0MAUOn-94oRhWeBKPsahmbNoJrnBIaxrecSbqSoZGfp0Esk-lRReqrMx5vld7NcK-45qzpGS_YZ_lVrpabStrVBQ-wpAWHPa-uOGwDxbOkaW5YYym4Nf_ucRLVigH95njOZu9mY40v9VoMYjBVnYXvhOfET5LZ9AdFd-LQWf_gmYnawxDaE2S12PB76H6grzb7wv8"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="text-xs font-bold uppercase tracking-widest text-tertiary mb-2 block">The Master's Blend</span>
+<h3 class="text-2xl font-bold font-headline text-primary">Premium Special Tea</h3>
+</div>
+<div class="text-right">
+<span class="text-2xl font-bold text-primary">₹480</span>
+<span class="text-sm text-on-surface-variant block">per kg</span>
+</div>
+</div>
+<p class="text-on-surface-variant mb-6 leading-relaxed">Reserved for the connoisseur. A deep amber pour with a rich, malty profile that lingers beautifully on the palate. Pure sophistication.</p>
+<button class="w-full py-4 bg-primary text-on-primary font-bold rounded-lg hover:shadow-lg hover:brightness-110 transition-all duration-300">
+                                Add to Cart
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section: Asymmetric Editorial -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5 relative">
+<div class="relative z-10 rounded-xl overflow-hidden editorial-shadow">
+<img alt="Tea Sourcing" class="w-full h-auto" data-alt="Macro photo of hands carefully picking fresh bright green tea leaves in a lush plantation during golden hour sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDQha-LgDom4RttTLsu1WbutW3iZPQB4HvCo6d0xa5uRF76Ca-SWAPl11X5Sx3QZkDpV6_H8yxbIBSe5BrdKM8hQNPczoR3Ctiz_6-3TqI8_t3UYQ6vsXUEUouKmKJiU1Oj5sG1wQEan2QN9hjlkpeHorEGvLSxrB8hscmrDtPjBtCfoObUWGYr8sngUpEK5hnAFIzKS-0Gqy0uv4o3RA9WZ2ftySQqXDaWItO9ui7bVtDNnqCq-SWaz3yQ_7WAiZN5684tICvgsh8"/>
+</div>
+<div class="absolute -bottom-8 -right-8 w-48 h-48 bg-tertiary-container rounded-xl -z-10 opacity-50"></div>
+</div>
+<div class="md:col-span-7">
+<h4 class="text-tertiary font-bold tracking-[0.2em] uppercase text-sm mb-6">Our Heritage</h4>
+<h2 class="text-5xl font-bold font-headline text-primary mb-8 leading-tight">Direct from the Heart of Assam's Soil</h2>
+<p class="text-lg text-on-surface-variant mb-6 leading-relaxed">
+                        At Barlaskar Tea, we believe that the best tea doesn't need a middleman. It needs a shorter journey from the bush to your kettle. Our estates are nurtured by the Brahmaputra’s waters and the rich alluvial soil unique to Assam.
+                    </p>
+<p class="text-lg text-on-surface-variant mb-10 leading-relaxed italic">
+                        "We don't just sell tea; we preserve the tradition of a perfect morning, ensuring the same strong flavor and aroma that has defined our family estates for generations."
+                    </p>
+<div class="grid grid-cols-2 gap-8 border-t border-outline-variant/30 pt-10">
+<div>
+<span class="text-4xl font-bold text-primary font-headline">100%</span>
+<p class="text-sm text-on-surface-variant font-medium mt-2">Pure Assam Origin</p>
+</div>
+<div>
+<span class="text-4xl font-bold text-primary font-headline">Zero</span>
+<p class="text-sm text-on-surface-variant font-medium mt-2">Artificial Additives</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Target Customers / Terroir Chips -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8 text-center mb-16">
+<h2 class="text-4xl font-bold font-headline text-primary mb-4 italic">Crafted for Every Destination</h2>
+<div class="w-24 h-1 bg-tertiary mx-auto"></div>
+</div>
+<div class="max-w-7xl mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Homes -->
+<div class="p-10 bg-surface-container-low rounded-xl text-center group hover:bg-primary transition-colors duration-500">
+<span class="material-symbols-outlined text-5xl text-tertiary mb-6 group-hover:text-tertiary-fixed-dim" data-icon="home">home</span>
+<h3 class="text-2xl font-bold font-headline mb-4 group-hover:text-white">For Homes</h3>
+<p class="text-on-surface-variant group-hover:text-white/80">Make your family time special with a tea that tastes like home. Consistent quality for your daily morning and evening cups.</p>
+</div>
+<!-- Hostels -->
+<div class="p-10 bg-surface-container-low rounded-xl text-center group hover:bg-primary transition-colors duration-500">
+<span class="material-symbols-outlined text-5xl text-tertiary mb-6 group-hover:text-tertiary-fixed-dim" data-icon="school">school</span>
+<h3 class="text-2xl font-bold font-headline mb-4 group-hover:text-white">For Hostels</h3>
+<p class="text-on-surface-variant group-hover:text-white/80">Reliable energy for long study sessions. Bulk availability ensures you never run out during exam season.</p>
+</div>
+<!-- Tea Stalls -->
+<div class="p-10 bg-surface-container-low rounded-xl text-center group hover:bg-primary transition-colors duration-500">
+<span class="material-symbols-outlined text-5xl text-tertiary mb-6 group-hover:text-tertiary-fixed-dim" data-icon="storefront">storefront</span>
+<h3 class="text-2xl font-bold font-headline mb-4 group-hover:text-white">For Tea Stalls</h3>
+<p class="text-on-surface-variant group-hover:text-white/80">Strong liquor and high yield. Win your customers' hearts with the rich color and bold flavor of Barlaskar.</p>
+</div>
+</div>
+</section>
+<!-- Bulk Order CTA -->
+<section class="py-24 px-8">
+<div class="max-w-7xl mx-auto bg-primary-container rounded-[2rem] p-12 md:p-20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-20 pointer-events-none">
+<img alt="Bulk Tea" class="w-full h-full object-cover" data-alt="Aesthetic pile of dark processed tea granules with soft atmospheric lighting and texture details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDml31M2N5GlN3Fh6CmysKhSh6-h1yqBMWiU7Do_xn_SOlfdk7Gee6JMI3t073AnyAyoMHOyeJL1Ahrq5yfcXJt9myksxd0bG3yGq9wqp_wG_RIVLbrhCMJ2txl7NeyV_0zVNmgD1jZJs4pxxfAKuWBuqqVA-_wajpe00pBLd3t5wJFbPxTqr9GeYXiQFYVtj16PN8D_u_nzaryOd8IAjy_x9TeBbdL2UZ4fI8FZnD4qAU9rEUnLt2kB9ilzMwqG9EL4pR4w6oIvUb-"/>
+</div>
+<div class="relative z-10 max-w-2xl">
+<h2 class="text-4xl md:text-5xl font-bold font-headline text-white mb-8">Wholesale &amp; Bulk Inquiries</h2>
+<p class="text-on-primary-container text-xl mb-12 leading-relaxed">
+                        Are you a distributor or business owner? We offer specialized pricing and fast logistics for bulk orders across the country. Let's grow together.
+                    </p>
+<div class="flex flex-col sm:flex-row items-center gap-6">
+<a class="flex items-center space-x-4 bg-[#25D366] text-white px-8 py-5 rounded-xl font-bold text-xl hover:scale-105 transition-transform w-full sm:w-auto" href="https://wa.me/916026524626" target="_blank">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span>WhatsApp: 6026524626</span>
+</a>
+<span class="text-on-primary-container font-medium">Available 24/7 for support</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 bg-surface">
+<div class="max-w-7xl mx-auto px-8">
+<h2 class="text-center text-4xl font-bold font-headline text-primary mb-16 italic">Voices from the Estate</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="p-8 border border-outline-variant/15 rounded-xl bg-surface-container-low italic">
+<p class="text-xl text-primary mb-6">"I've been sourcing tea for my roadside stall for 10 years. Barlaskar Tea has the most consistent strength. My customers can tell the difference immediately."</p>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container"></div>
+<div>
+<p class="font-bold text-primary">Rajesh Kumar</p>
+<p class="text-sm text-on-surface-variant">Owner, Tea Junction</p>
+</div>
+</div>
+</div>
+<div class="p-8 border border-outline-variant/15 rounded-xl bg-surface-container-low italic">
+<p class="text-xl text-primary mb-6">"The Premium Special blend is exceptional. It has that distinctive malty Assam note that is hard to find in commercial brands. High quality at a fair price."</p>
+<div class="flex items-center space-x-4">
+<div class="w-12 h-12 rounded-full bg-secondary-container"></div>
+<div>
+<p class="font-bold text-primary">Priya Sharma</p>
+<p class="text-sm text-on-surface-variant">Tea Enthusiast</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1a3c34] text-[#fbfbe2] w-full py-16 px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 max-w-7xl mx-auto">
+<div class="space-y-6">
+<div class="text-lg font-headline italic text-[#735c00]">Barlaskar Tea</div>
+<p class="text-[#fbfbe2]/60 font-body text-sm leading-relaxed">
+                    Cultivating the finest traditions of Assam tea craft. From our family-owned gardens to your cherished morning ritual.
+                </p>
+<div class="flex space-x-4">
+<span class="material-symbols-outlined" data-icon="facebook">social_leaderboard</span>
+<span class="material-symbols-outlined" data-icon="instagram">retweet</span>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold tracking-wider">Quick Links</h4>
+<nav class="flex flex-col space-y-2">
+<a class="text-[#fbfbe2]/60 hover:text-[#fbfbe2] transition-opacity" href="#">Shipping Policy</a>
+<a class="text-[#fbfbe2]/60 hover:text-[#fbfbe2] transition-opacity" href="#">Privacy Policy</a>
+<a class="text-[#fbfbe2]/60 hover:text-[#fbfbe2] transition-opacity" href="#">Terms of Service</a>
+</nav>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold tracking-wider">Support</h4>
+<div class="flex flex-col space-y-2">
+<a class="text-[#fbfbe2]/60 hover:text-[#fbfbe2] transition-opacity underline" href="tel:+916026524626">Contact: +91 6026524626</a>
+<a class="text-[#fbfbe2]/60 hover:text-[#fbfbe2] transition-opacity" href="#">WhatsApp Support</a>
+<a class="text-[#fbfbe2]/60 hover:text-[#fbfbe2] transition-opacity" href="#">Order Tracking</a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="font-bold tracking-wider">Newsletter</h4>
+<p class="text-xs text-[#fbfbe2]/60 mb-4">Subscribe for special harvesting alerts and premium member discounts.</p>
+<div class="flex">
+<input class="bg-primary/50 border-none rounded-l-lg p-3 w-full focus:ring-1 focus:ring-tertiary" placeholder="Email" type="email"/>
+<button class="bg-tertiary px-4 rounded-r-lg"><span class="material-symbols-outlined" data-icon="send">send</span></button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-[#fbfbe2]/10 text-center">
+<p class="text-[#fbfbe2]/40 text-sm font-body tracking-wide">© 2024 Barlaskar Tea. Cultivated in the Heart of Assam.</p>
+</div>
+</footer>
+</body></html>
